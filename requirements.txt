@@ -1,0 +1,6 @@
+# Python 3.14 (Tkinter ships with Python)
+Pillow>=12.3.0        # image utility work: cutting, scaling, rotating the AI art
+numpy>=2.5.2          # sprite processing, experiments
+matplotlib>=3.11.1    # experiment charts (experiments/run_experiments.py)
+pygame-ce>=2.5.8      # OPTIONAL: sound and music only (the game runs silently without it)
+pytest>=9.2.0         # tests
