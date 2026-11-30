@@ -1,0 +1,884 @@
+{
+  "vertices": [
+    {
+      "id": 1,
+      "x": 440.0,
+      "y": 612.0,
+      "type": "Start",
+      "checkpoint_order": null,
+      "active": true
+    },
+    {
+      "id": 2,
+      "x": 560.0,
+      "y": 612.0,
+      "type": "Checkpoint",
+      "checkpoint_order": 1,
+      "active": true
+    },
+    {
+      "id": 3,
+      "x": 670.0,
+      "y": 668.0,
+      "type": "Intersection",
+      "checkpoint_order": null,
+      "active": true
+    },
+    {
+      "id": 4,
+      "x": 770.0,
+      "y": 612.0,
+      "type": "Checkpoint",
+      "checkpoint_order": 2,
+      "active": true
+    },
+    {
+      "id": 5,
+      "x": 915.0,
+      "y": 668.0,
+      "type": "FuelStation",
+      "checkpoint_order": null,
+      "active": true
+    },
+    {
+      "id": 6,
+      "x": 1010.0,
+      "y": 470.0,
+      "type": "Intersection",
+      "checkpoint_order": null,
+      "active": true
+    },
+    {
+      "id": 7,
+      "x": 1080.0,
+      "y": 395.0,
+      "type": "Intersection",
+      "checkpoint_order": null,
+      "active": true
+    },
+    {
+      "id": 8,
+      "x": 990.0,
+      "y": 330.0,
+      "type": "Checkpoint",
+      "checkpoint_order": 3,
+      "active": true
+    },
+    {
+      "id": 9,
+      "x": 1085.0,
+      "y": 250.0,
+      "type": "NitroPickup",
+      "checkpoint_order": null,
+      "active": true
+    },
+    {
+      "id": 10,
+      "x": 1015.0,
+      "y": 180.0,
+      "type": "Checkpoint",
+      "checkpoint_order": 4,
+      "active": true
+    },
+    {
+      "id": 11,
+      "x": 965.0,
+      "y": 62.0,
+      "type": "Intersection",
+      "checkpoint_order": null,
+      "active": true
+    },
+    {
+      "id": 12,
+      "x": 850.0,
+      "y": 112.0,
+      "type": "Checkpoint",
+      "checkpoint_order": 5,
+      "active": true
+    },
+    {
+      "id": 13,
+      "x": 740.0,
+      "y": 58.0,
+      "type": "NitroPickup",
+      "checkpoint_order": null,
+      "active": true
+    },
+    {
+      "id": 14,
+      "x": 625.0,
+      "y": 150.0,
+      "type": "Checkpoint",
+      "checkpoint_order": 6,
+      "active": true
+    },
+    {
+      "id": 15,
+      "x": 470.0,
+      "y": 95.0,
+      "type": "FuelStation",
+      "checkpoint_order": null,
+      "active": true
+    },
+    {
+      "id": 16,
+      "x": 470.0,
+      "y": 240.0,
+      "type": "Checkpoint",
+      "checkpoint_order": 7,
+      "active": true
+    },
+    {
+      "id": 17,
+      "x": 345.0,
+      "y": 212.0,
+      "type": "Intersection",
+      "checkpoint_order": null,
+      "active": true
+    },
+    {
+      "id": 18,
+      "x": 300.0,
+      "y": 318.0,
+      "type": "Checkpoint",
+      "checkpoint_order": 8,
+      "active": true
+    },
+    {
+      "id": 19,
+      "x": 268.0,
+      "y": 612.0,
+      "type": "Checkpoint",
+      "checkpoint_order": 9,
+      "active": true
+    },
+    {
+      "id": 20,
+      "x": 400.0,
+      "y": 612.0,
+      "type": "Finish",
+      "checkpoint_order": null,
+      "active": true
+    },
+    {
+      "id": 21,
+      "x": 640.0,
+      "y": 470.0,
+      "type": "DeadEnd",
+      "checkpoint_order": null,
+      "active": true
+    },
+    {
+      "id": 22,
+      "x": 860.0,
+      "y": 480.0,
+      "type": "Intersection",
+      "checkpoint_order": null,
+      "active": true
+    },
+    {
+      "id": 23,
+      "x": 128.0,
+      "y": 465.0,
+      "type": "Intersection",
+      "checkpoint_order": null,
+      "active": true
+    },
+    {
+      "id": 24,
+      "x": 338.0,
+      "y": 612.0,
+      "type": "Checkpoint",
+      "checkpoint_order": 10,
+      "active": true
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1_2",
+      "from_node": 1,
+      "to_node": 2,
+      "distance": 120.0,
+      "base_time": 5.0,
+      "fuel_cost": 2.1,
+      "difficulty": 1,
+      "status": "Open",
+      "is_shortcut": false,
+      "directed": false,
+      "shape": [],
+      "active_blockages": []
+    },
+    {
+      "id": "e19_24",
+      "from_node": 19,
+      "to_node": 24,
+      "distance": 70.0,
+      "base_time": 2.9,
+      "fuel_cost": 1.23,
+      "difficulty": 1,
+      "status": "Open",
+      "is_shortcut": false,
+      "directed": false,
+      "shape": [],
+      "active_blockages": []
+    },
+    {
+      "id": "e24_20",
+      "from_node": 24,
+      "to_node": 20,
+      "distance": 62.0,
+      "base_time": 2.6,
+      "fuel_cost": 1.09,
+      "difficulty": 1,
+      "status": "Open",
+      "is_shortcut": false,
+      "directed": false,
+      "shape": [],
+      "active_blockages": []
+    },
+    {
+      "id": "e20_1_lap",
+      "from_node": 20,
+      "to_node": 1,
+      "distance": 40.0,
+      "base_time": 1.7,
+      "fuel_cost": 0.7,
+      "difficulty": 1,
+      "status": "Open",
+      "is_shortcut": false,
+      "directed": true,
+      "shape": [],
+      "active_blockages": []
+    },
+    {
+      "id": "e2_4_main",
+      "from_node": 2,
+      "to_node": 4,
+      "distance": 226.7,
+      "base_time": 15.1,
+      "fuel_cost": 4.42,
+      "difficulty": 2,
+      "status": "Open",
+      "is_shortcut": false,
+      "directed": false,
+      "shape": [
+        [
+          615.0,
+          612.0
+        ],
+        [
+          640.0,
+          590.0
+        ],
+        [
+          680.0,
+          590.0
+        ],
+        [
+          705.0,
+          612.0
+        ]
+      ],
+      "active_blockages": []
+    },
+    {
+      "id": "e2_3",
+      "from_node": 2,
+      "to_node": 3,
+      "distance": 124.2,
+      "base_time": 6.9,
+      "fuel_cost": 2.27,
+      "difficulty": 2,
+      "status": "Open",
+      "is_shortcut": false,
+      "directed": false,
+      "shape": [
+        [
+          610.0,
+          645.0
+        ]
+      ],
+      "active_blockages": []
+    },
+    {
+      "id": "e3_4",
+      "from_node": 3,
+      "to_node": 4,
+      "distance": 122.6,
+      "base_time": 6.8,
+      "fuel_cost": 2.24,
+      "difficulty": 2,
+      "status": "Open",
+      "is_shortcut": false,
+      "directed": false,
+      "shape": [
+        [
+          725.0,
+          662.0
+        ]
+      ],
+      "active_blockages": []
+    },
+    {
+      "id": "e2_21",
+      "from_node": 2,
+      "to_node": 21,
+      "distance": 167.1,
+      "base_time": 15.2,
+      "fuel_cost": 3.51,
+      "difficulty": 3,
+      "status": "Open",
+      "is_shortcut": false,
+      "directed": false,
+      "shape": [
+        [
+          592.0,
+          560.0
+        ],
+        [
+          605.0,
+          505.0
+        ]
+      ],
+      "active_blockages": []
+    },
+    {
+      "id": "e4_6",
+      "from_node": 4,
+      "to_node": 6,
+      "distance": 320.3,
+      "base_time": 16.0,
+      "fuel_cost": 5.86,
+      "difficulty": 2,
+      "status": "Open",
+      "is_shortcut": false,
+      "directed": false,
+      "shape": [
+        [
+          880.0,
+          610.0
+        ],
+        [
+          965.0,
+          578.0
+        ],
+        [
+          1000.0,
+          525.0
+        ]
+      ],
+      "active_blockages": []
+    },
+    {
+      "id": "e4_5",
+      "from_node": 4,
+      "to_node": 5,
+      "distance": 161.3,
+      "base_time": 13.4,
+      "fuel_cost": 2.58,
+      "difficulty": 1,
+      "status": "Open",
+      "is_shortcut": false,
+      "directed": false,
+      "shape": [
+        [
+          840.0,
+          662.0
+        ]
+      ],
+      "active_blockages": []
+    },
+    {
+      "id": "e5_6",
+      "from_node": 5,
+      "to_node": 6,
+      "distance": 293.3,
+      "base_time": 24.4,
+      "fuel_cost": 4.69,
+      "difficulty": 1,
+      "status": "Open",
+      "is_shortcut": false,
+      "directed": false,
+      "shape": [
+        [
+          1000.0,
+          662.0
+        ],
+        [
+          1045.0,
+          560.0
+        ]
+      ],
+      "active_blockages": []
+    },
+    {
+      "id": "e4_22_sc",
+      "from_node": 4,
+      "to_node": 22,
+      "distance": 161.4,
+      "base_time": 8.5,
+      "fuel_cost": 5.81,
+      "difficulty": 4,
+      "status": "Open",
+      "is_shortcut": true,
+      "directed": false,
+      "shape": [
+        [
+          800.0,
+          548.0
+        ]
+      ],
+      "active_blockages": []
+    },
+    {
+      "id": "e22_8_sc",
+      "from_node": 22,
+      "to_node": 8,
+      "distance": 200.4,
+      "base_time": 10.5,
+      "fuel_cost": 7.21,
+      "difficulty": 4,
+      "status": "Open",
+      "is_shortcut": true,
+      "directed": false,
+      "shape": [
+        [
+          930.0,
+          420.0
+        ]
+      ],
+      "active_blockages": []
+    },
+    {
+      "id": "e6_8_main",
+      "from_node": 6,
+      "to_node": 8,
+      "distance": 150.5,
+      "base_time": 10.0,
+      "fuel_cost": 2.93,
+      "difficulty": 2,
+      "status": "Open",
+      "is_shortcut": false,
+      "directed": false,
+      "shape": [
+        [
+          1012.0,
+          420.0
+        ],
+        [
+          990.0,
+          402.0
+        ],
+        [
+          990.0,
+          372.0
+        ]
+      ],
+      "active_blockages": []
+    },
+    {
+      "id": "e6_7",
+      "from_node": 6,
+      "to_node": 7,
+      "distance": 114.9,
+      "base_time": 6.4,
+      "fuel_cost": 2.1,
+      "difficulty": 2,
+      "status": "Open",
+      "is_shortcut": false,
+      "directed": false,
+      "shape": [
+        [
+          1062.0,
+          452.0
+        ]
+      ],
+      "active_blockages": []
+    },
+    {
+      "id": "e7_8",
+      "from_node": 7,
+      "to_node": 8,
+      "distance": 126.7,
+      "base_time": 7.0,
+      "fuel_cost": 2.32,
+      "difficulty": 2,
+      "status": "Open",
+      "is_shortcut": false,
+      "directed": false,
+      "shape": [
+        [
+          1062.0,
+          345.0
+        ]
+      ],
+      "active_blockages": []
+    },
+    {
+      "id": "e8_10_main",
+      "from_node": 8,
+      "to_node": 10,
+      "distance": 153.4,
+      "base_time": 7.7,
+      "fuel_cost": 2.81,
+      "difficulty": 2,
+      "status": "Open",
+      "is_shortcut": false,
+      "directed": false,
+      "shape": [
+        [
+          1012.0,
+          258.0
+        ]
+      ],
+      "active_blockages": []
+    },
+    {
+      "id": "e8_9",
+      "from_node": 8,
+      "to_node": 9,
+      "distance": 128.8,
+      "base_time": 8.1,
+      "fuel_cost": 2.45,
+      "difficulty": 3,
+      "status": "Open",
+      "is_shortcut": false,
+      "directed": false,
+      "shape": [
+        [
+          1052.0,
+          300.0
+        ]
+      ],
+      "active_blockages": []
+    },
+    {
+      "id": "e9_10",
+      "from_node": 9,
+      "to_node": 10,
+      "distance": 120.3,
+      "base_time": 7.5,
+      "fuel_cost": 2.29,
+      "difficulty": 3,
+      "status": "Open",
+      "is_shortcut": false,
+      "directed": false,
+      "shape": [
+        [
+          1078.0,
+          195.0
+        ]
+      ],
+      "active_blockages": []
+    },
+    {
+      "id": "e10_12_main",
+      "from_node": 10,
+      "to_node": 12,
+      "distance": 205.4,
+      "base_time": 10.3,
+      "fuel_cost": 3.76,
+      "difficulty": 2,
+      "status": "Open",
+      "is_shortcut": false,
+      "directed": false,
+      "shape": [
+        [
+          1000.0,
+          132.0
+        ],
+        [
+          932.0,
+          106.0
+        ]
+      ],
+      "active_blockages": []
+    },
+    {
+      "id": "e10_11",
+      "from_node": 10,
+      "to_node": 11,
+      "distance": 149.0,
+      "base_time": 8.3,
+      "fuel_cost": 2.73,
+      "difficulty": 2,
+      "status": "Open",
+      "is_shortcut": false,
+      "directed": false,
+      "shape": [
+        [
+          1018.0,
+          92.0
+        ]
+      ],
+      "active_blockages": []
+    },
+    {
+      "id": "e11_12",
+      "from_node": 11,
+      "to_node": 12,
+      "distance": 134.4,
+      "base_time": 7.5,
+      "fuel_cost": 2.46,
+      "difficulty": 2,
+      "status": "Open",
+      "is_shortcut": false,
+      "directed": false,
+      "shape": [
+        [
+          900.0,
+          64.0
+        ]
+      ],
+      "active_blockages": []
+    },
+    {
+      "id": "e12_14_main",
+      "from_node": 12,
+      "to_node": 14,
+      "distance": 228.3,
+      "base_time": 9.5,
+      "fuel_cost": 4.0,
+      "difficulty": 1,
+      "status": "Open",
+      "is_shortcut": false,
+      "directed": false,
+      "shape": [
+        [
+          740.0,
+          128.0
+        ]
+      ],
+      "active_blockages": []
+    },
+    {
+      "id": "e12_13",
+      "from_node": 12,
+      "to_node": 13,
+      "distance": 126.5,
+      "base_time": 7.9,
+      "fuel_cost": 2.4,
+      "difficulty": 3,
+      "status": "Open",
+      "is_shortcut": false,
+      "directed": false,
+      "shape": [
+        [
+          800.0,
+          70.0
+        ]
+      ],
+      "active_blockages": []
+    },
+    {
+      "id": "e13_14",
+      "from_node": 13,
+      "to_node": 14,
+      "distance": 165.8,
+      "base_time": 10.4,
+      "fuel_cost": 3.15,
+      "difficulty": 3,
+      "status": "Open",
+      "is_shortcut": false,
+      "directed": false,
+      "shape": [
+        [
+          670.0,
+          66.0
+        ]
+      ],
+      "active_blockages": []
+    },
+    {
+      "id": "e14_16_main",
+      "from_node": 14,
+      "to_node": 16,
+      "distance": 189.7,
+      "base_time": 12.6,
+      "fuel_cost": 3.7,
+      "difficulty": 2,
+      "status": "Open",
+      "is_shortcut": false,
+      "directed": false,
+      "shape": [
+        [
+          570.0,
+          166.0
+        ],
+        [
+          552.0,
+          196.0
+        ],
+        [
+          515.0,
+          200.0
+        ],
+        [
+          490.0,
+          222.0
+        ]
+      ],
+      "active_blockages": []
+    },
+    {
+      "id": "e14_15",
+      "from_node": 14,
+      "to_node": 15,
+      "distance": 174.6,
+      "base_time": 14.5,
+      "fuel_cost": 2.79,
+      "difficulty": 1,
+      "status": "Open",
+      "is_shortcut": false,
+      "directed": false,
+      "shape": [
+        [
+          560.0,
+          96.0
+        ]
+      ],
+      "active_blockages": []
+    },
+    {
+      "id": "e15_16",
+      "from_node": 15,
+      "to_node": 16,
+      "distance": 164.6,
+      "base_time": 13.7,
+      "fuel_cost": 2.63,
+      "difficulty": 1,
+      "status": "Open",
+      "is_shortcut": false,
+      "directed": false,
+      "shape": [
+        [
+          432.0,
+          150.0
+        ]
+      ],
+      "active_blockages": []
+    },
+    {
+      "id": "e16_18_main",
+      "from_node": 16,
+      "to_node": 18,
+      "distance": 187.1,
+      "base_time": 7.8,
+      "fuel_cost": 3.27,
+      "difficulty": 1,
+      "status": "Open",
+      "is_shortcut": false,
+      "directed": false,
+      "shape": [
+        [
+          382.0,
+          280.0
+        ]
+      ],
+      "active_blockages": []
+    },
+    {
+      "id": "e16_17",
+      "from_node": 16,
+      "to_node": 17,
+      "distance": 133.2,
+      "base_time": 7.4,
+      "fuel_cost": 2.44,
+      "difficulty": 2,
+      "status": "Open",
+      "is_shortcut": false,
+      "directed": false,
+      "shape": [
+        [
+          400.0,
+          206.0
+        ]
+      ],
+      "active_blockages": []
+    },
+    {
+      "id": "e17_18",
+      "from_node": 17,
+      "to_node": 18,
+      "distance": 122.0,
+      "base_time": 6.8,
+      "fuel_cost": 2.23,
+      "difficulty": 2,
+      "status": "Open",
+      "is_shortcut": false,
+      "directed": false,
+      "shape": [
+        [
+          302.0,
+          262.0
+        ]
+      ],
+      "active_blockages": []
+    },
+    {
+      "id": "e18_23",
+      "from_node": 18,
+      "to_node": 23,
+      "distance": 253.0,
+      "base_time": 12.7,
+      "fuel_cost": 4.63,
+      "difficulty": 2,
+      "status": "Open",
+      "is_shortcut": false,
+      "directed": false,
+      "shape": [
+        [
+          215.0,
+          332.0
+        ],
+        [
+          150.0,
+          385.0
+        ]
+      ],
+      "active_blockages": []
+    },
+    {
+      "id": "e23_19",
+      "from_node": 23,
+      "to_node": 19,
+      "distance": 252.5,
+      "base_time": 12.6,
+      "fuel_cost": 4.62,
+      "difficulty": 2,
+      "status": "Open",
+      "is_shortcut": false,
+      "directed": false,
+      "shape": [
+        [
+          130.0,
+          560.0
+        ],
+        [
+          190.0,
+          612.0
+        ]
+      ],
+      "active_blockages": []
+    },
+    {
+      "id": "e18_19_sc",
+      "from_node": 18,
+      "to_node": 19,
+      "distance": 295.8,
+      "base_time": 15.6,
+      "fuel_cost": 10.65,
+      "difficulty": 4,
+      "status": "Open",
+      "is_shortcut": true,
+      "directed": false,
+      "shape": [
+        [
+          286.0,
+          470.0
+        ]
+      ],
+      "active_blockages": []
+    }
+  ]
+}
