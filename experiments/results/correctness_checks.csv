@@ -1,0 +1,190 @@
+check,passed,detail,experiment
+BFS min edge count sparse V=100,True,BFS 17 edges vs unit-weight Dijkstra 17,1
+BFS min edge count sparse V=200,True,BFS 22 edges vs unit-weight Dijkstra 22,1
+BFS min edge count sparse V=400,True,BFS 18 edges vs unit-weight Dijkstra 18,1
+BFS min edge count sparse V=800,True,BFS 42 edges vs unit-weight Dijkstra 42,1
+BFS min edge count sparse V=1600,True,BFS 55 edges vs unit-weight Dijkstra 55,1
+BFS min edge count sparse V=3200,True,BFS 80 edges vs unit-weight Dijkstra 80,1
+BFS min edge count dense V=100,True,BFS 5 edges vs unit-weight Dijkstra 5,1
+BFS min edge count dense V=200,True,BFS 5 edges vs unit-weight Dijkstra 5,1
+BFS min edge count dense V=400,True,BFS 9 edges vs unit-weight Dijkstra 9,1
+BFS min edge count dense V=800,True,BFS 15 edges vs unit-weight Dijkstra 15,1
+BFS min edge count dense V=1600,True,BFS 24 edges vs unit-weight Dijkstra 24,1
+BFS min edge count dense V=3200,True,BFS 31 edges vs unit-weight Dijkstra 31,1
+DFS components planted=1,True,found 1,1
+DFS components planted=3,True,found 3,1
+DFS components planted=5,True,found 5,1
+DFS no cycle in a tree,True,50-vertex binary tree,1
+DFS finds cycle in a road graph,True,"200 vertices, k=3",1
+"A* cost == Dijkstra cost [circuit1, distance, q0]",True,1835.5000 vs 1835.5000; expanded D=24 A*=23,2
+"A* cost == Dijkstra cost [circuit1, distance, q1]",True,361.8000 vs 361.8000; expanded D=8 A*=3,2
+"A* cost == Dijkstra cost [circuit1, distance, q2]",True,559.2000 vs 559.2000; expanded D=14 A*=4,2
+"A* cost == Dijkstra cost [circuit1, distance, q3]",True,947.3000 vs 947.3000; expanded D=20 A*=11,2
+"A* cost == Dijkstra cost [circuit1, distance, q4]",True,672.6000 vs 672.6000; expanded D=13 A*=4,2
+"A* cost == Dijkstra cost [circuit1, distance, q5]",True,161.4000 vs 161.4000; expanded D=2 A*=2,2
+"A* cost == Dijkstra cost [circuit1, balanced, q0]",True,7.5686 vs 7.5686; expanded D=24 A*=23,2
+"A* cost == Dijkstra cost [circuit1, balanced, q1]",True,1.7302 vs 1.7302; expanded D=9 A*=4,2
+"A* cost == Dijkstra cost [circuit1, balanced, q2]",True,2.3684 vs 2.3684; expanded D=13 A*=4,2
+"A* cost == Dijkstra cost [circuit1, balanced, q3]",True,4.1578 vs 4.1578; expanded D=22 A*=17,2
+"A* cost == Dijkstra cost [circuit1, balanced, q4]",True,2.8400 vs 2.8400; expanded D=14 A*=6,2
+"A* cost == Dijkstra cost [circuit1, balanced, q5]",True,0.7847 vs 0.7847; expanded D=2 A*=2,2
+"A* cost == Dijkstra cost [circuit2, distance, q0]",True,470.1000 vs 470.1000; expanded D=12 A*=4,2
+"A* cost == Dijkstra cost [circuit2, distance, q1]",True,576.0000 vs 576.0000; expanded D=14 A*=8,2
+"A* cost == Dijkstra cost [circuit2, distance, q2]",True,278.3000 vs 278.3000; expanded D=5 A*=3,2
+"A* cost == Dijkstra cost [circuit2, distance, q3]",True,801.4000 vs 801.4000; expanded D=19 A*=9,2
+"A* cost == Dijkstra cost [circuit2, distance, q4]",True,1555.8000 vs 1555.8000; expanded D=25 A*=21,2
+"A* cost == Dijkstra cost [circuit2, distance, q5]",True,0.0000 vs 0.0000; expanded D=1 A*=1,2
+"A* cost == Dijkstra cost [circuit2, balanced, q0]",True,2.2567 vs 2.2567; expanded D=13 A*=4,2
+"A* cost == Dijkstra cost [circuit2, balanced, q1]",True,2.5543 vs 2.5543; expanded D=14 A*=9,2
+"A* cost == Dijkstra cost [circuit2, balanced, q2]",True,1.3152 vs 1.3152; expanded D=6 A*=3,2
+"A* cost == Dijkstra cost [circuit2, balanced, q3]",True,3.8628 vs 3.8628; expanded D=19 A*=10,2
+"A* cost == Dijkstra cost [circuit2, balanced, q4]",True,7.3314 vs 7.3314; expanded D=25 A*=22,2
+"A* cost == Dijkstra cost [circuit2, balanced, q5]",True,0.0000 vs 0.0000; expanded D=1 A*=1,2
+"A* cost == Dijkstra cost [circuit3, distance, q0]",True,432.1000 vs 432.1000; expanded D=13 A*=4,2
+"A* cost == Dijkstra cost [circuit3, distance, q1]",True,400.0000 vs 400.0000; expanded D=9 A*=4,2
+"A* cost == Dijkstra cost [circuit3, distance, q2]",True,670.0000 vs 670.0000; expanded D=23 A*=6,2
+"A* cost == Dijkstra cost [circuit3, distance, q3]",True,520.0000 vs 520.0000; expanded D=10 A*=5,2
+"A* cost == Dijkstra cost [circuit3, distance, q4]",True,425.0000 vs 425.0000; expanded D=15 A*=5,2
+"A* cost == Dijkstra cost [circuit3, distance, q5]",True,1240.0000 vs 1240.0000; expanded D=24 A*=17,2
+"A* cost == Dijkstra cost [circuit3, balanced, q0]",True,1.8442 vs 1.8442; expanded D=11 A*=4,2
+"A* cost == Dijkstra cost [circuit3, balanced, q1]",True,1.7100 vs 1.7100; expanded D=9 A*=4,2
+"A* cost == Dijkstra cost [circuit3, balanced, q2]",True,3.0205 vs 3.0205; expanded D=23 A*=9,2
+"A* cost == Dijkstra cost [circuit3, balanced, q3]",True,2.3015 vs 2.3015; expanded D=10 A*=6,2
+"A* cost == Dijkstra cost [circuit3, balanced, q4]",True,1.8650 vs 1.8650; expanded D=14 A*=5,2
+"A* cost == Dijkstra cost [circuit3, balanced, q5]",True,5.4730 vs 5.4730; expanded D=24 A*=17,2
+"A* cost == Dijkstra cost [generated, distance, q0]",True,631.8000 vs 631.8000; expanded D=16 A*=6,2
+"A* cost == Dijkstra cost [generated, distance, q1]",True,691.2000 vs 691.2000; expanded D=11 A*=7,2
+"A* cost == Dijkstra cost [generated, distance, q2]",True,112.9000 vs 112.9000; expanded D=3 A*=2,2
+"A* cost == Dijkstra cost [generated, distance, q3]",True,0.0000 vs 0.0000; expanded D=1 A*=1,2
+"A* cost == Dijkstra cost [generated, distance, q4]",True,328.8000 vs 328.8000; expanded D=8 A*=4,2
+"A* cost == Dijkstra cost [generated, distance, q5]",True,1389.9000 vs 1389.9000; expanded D=26 A*=23,2
+"A* cost == Dijkstra cost [generated, balanced, q0]",True,2.6093 vs 2.6093; expanded D=16 A*=7,2
+"A* cost == Dijkstra cost [generated, balanced, q1]",True,2.9469 vs 2.9469; expanded D=11 A*=7,2
+"A* cost == Dijkstra cost [generated, balanced, q2]",True,0.4598 vs 0.4598; expanded D=3 A*=2,2
+"A* cost == Dijkstra cost [generated, balanced, q3]",True,0.0000 vs 0.0000; expanded D=1 A*=1,2
+"A* cost == Dijkstra cost [generated, balanced, q4]",True,1.3449 vs 1.3449; expanded D=8 A*=4,2
+"A* cost == Dijkstra cost [generated, balanced, q5]",True,6.0097 vs 6.0097; expanded D=26 A*=25,2
+"A* cost == Dijkstra cost [random_V100, distance, q0]",True,14.3400 vs 14.3400; expanded D=2 A*=2,2
+"A* cost == Dijkstra cost [random_V100, distance, q1]",True,585.5000 vs 585.5000; expanded D=31 A*=9,2
+"A* cost == Dijkstra cost [random_V100, distance, q2]",True,692.7900 vs 692.7900; expanded D=40 A*=14,2
+"A* cost == Dijkstra cost [random_V100, distance, q3]",True,183.7400 vs 183.7400; expanded D=8 A*=3,2
+"A* cost == Dijkstra cost [random_V100, distance, q4]",True,971.3200 vs 971.3200; expanded D=65 A*=30,2
+"A* cost == Dijkstra cost [random_V100, distance, q5]",True,311.9700 vs 311.9700; expanded D=25 A*=7,2
+"A* cost == Dijkstra cost [random_V100, balanced, q0]",True,0.1428 vs 0.1428; expanded D=2 A*=2,2
+"A* cost == Dijkstra cost [random_V100, balanced, q1]",True,2.4086 vs 2.4086; expanded D=29 A*=10,2
+"A* cost == Dijkstra cost [random_V100, balanced, q2]",True,3.3272 vs 3.3272; expanded D=48 A*=18,2
+"A* cost == Dijkstra cost [random_V100, balanced, q3]",True,0.8805 vs 0.8805; expanded D=11 A*=4,2
+"A* cost == Dijkstra cost [random_V100, balanced, q4]",True,4.5351 vs 4.5351; expanded D=70 A*=48,2
+"A* cost == Dijkstra cost [random_V100, balanced, q5]",True,1.4060 vs 1.4060; expanded D=26 A*=10,2
+"A* cost == Dijkstra cost [random_V300, distance, q0]",True,598.9300 vs 598.9300; expanded D=142 A*=5,2
+"A* cost == Dijkstra cost [random_V300, distance, q1]",True,881.6500 vs 881.6500; expanded D=183 A*=89,2
+"A* cost == Dijkstra cost [random_V300, distance, q2]",True,506.3000 vs 506.3000; expanded D=69 A*=19,2
+"A* cost == Dijkstra cost [random_V300, distance, q3]",True,1006.5900 vs 1006.5900; expanded D=181 A*=76,2
+"A* cost == Dijkstra cost [random_V300, distance, q4]",True,664.2900 vs 664.2900; expanded D=103 A*=27,2
+"A* cost == Dijkstra cost [random_V300, distance, q5]",True,1141.9900 vs 1141.9900; expanded D=272 A*=78,2
+"A* cost == Dijkstra cost [random_V300, balanced, q0]",True,2.2812 vs 2.2812; expanded D=117 A*=5,2
+"A* cost == Dijkstra cost [random_V300, balanced, q1]",True,3.8023 vs 3.8023; expanded D=181 A*=102,2
+"A* cost == Dijkstra cost [random_V300, balanced, q2]",True,2.0447 vs 2.0447; expanded D=64 A*=23,2
+"A* cost == Dijkstra cost [random_V300, balanced, q3]",True,4.4808 vs 4.4808; expanded D=174 A*=99,2
+"A* cost == Dijkstra cost [random_V300, balanced, q4]",True,2.9668 vs 2.9668; expanded D=110 A*=34,2
+"A* cost == Dijkstra cost [random_V300, balanced, q5]",True,5.2174 vs 5.2174; expanded D=272 A*=179,2
+"A* cost == Dijkstra cost [random_V1000, distance, q0]",True,1361.5600 vs 1361.5600; expanded D=950 A*=488,2
+"A* cost == Dijkstra cost [random_V1000, distance, q1]",True,558.4300 vs 558.4300; expanded D=535 A*=59,2
+"A* cost == Dijkstra cost [random_V1000, distance, q2]",True,247.6600 vs 247.6600; expanded D=85 A*=26,2
+"A* cost == Dijkstra cost [random_V1000, distance, q3]",True,891.5600 vs 891.5600; expanded D=649 A*=223,2
+"A* cost == Dijkstra cost [random_V1000, distance, q4]",True,546.1900 vs 546.1900; expanded D=427 A*=71,2
+"A* cost == Dijkstra cost [random_V1000, distance, q5]",True,454.5300 vs 454.5300; expanded D=286 A*=83,2
+"A* cost == Dijkstra cost [random_V1000, balanced, q0]",True,6.3231 vs 6.3231; expanded D=956 A*=743,2
+"A* cost == Dijkstra cost [random_V1000, balanced, q1]",True,2.6074 vs 2.6074; expanded D=544 A*=107,2
+"A* cost == Dijkstra cost [random_V1000, balanced, q2]",True,1.3513 vs 1.3513; expanded D=97 A*=46,2
+"A* cost == Dijkstra cost [random_V1000, balanced, q3]",True,3.7272 vs 3.7272; expanded D=614 A*=274,2
+"A* cost == Dijkstra cost [random_V1000, balanced, q4]",True,2.6739 vs 2.6739; expanded D=461 A*=154,2
+"A* cost == Dijkstra cost [random_V1000, balanced, q5]",True,2.1007 vs 2.1007; expanded D=291 A*=100,2
+"A* cost == Dijkstra cost [random_V3000, distance, q0]",True,880.4000 vs 880.4000; expanded D=2533 A*=685,2
+"A* cost == Dijkstra cost [random_V3000, distance, q1]",True,702.1700 vs 702.1700; expanded D=1087 A*=369,2
+"A* cost == Dijkstra cost [random_V3000, distance, q2]",True,1206.6000 vs 1206.6000; expanded D=2582 A*=1047,2
+"A* cost == Dijkstra cost [random_V3000, distance, q3]",True,1411.1000 vs 1411.1000; expanded D=2704 A*=1416,2
+"A* cost == Dijkstra cost [random_V3000, distance, q4]",True,870.7000 vs 870.7000; expanded D=2735 A*=754,2
+"A* cost == Dijkstra cost [random_V3000, distance, q5]",True,1318.6600 vs 1318.6600; expanded D=2973 A*=1549,2
+"A* cost == Dijkstra cost [random_V3000, balanced, q0]",True,4.3451 vs 4.3451; expanded D=2472 A*=1202,2
+"A* cost == Dijkstra cost [random_V3000, balanced, q1]",True,3.8326 vs 3.8326; expanded D=1269 A*=776,2
+"A* cost == Dijkstra cost [random_V3000, balanced, q2]",True,6.2885 vs 6.2885; expanded D=2664 A*=1979,2
+"A* cost == Dijkstra cost [random_V3000, balanced, q3]",True,7.0575 vs 7.0575; expanded D=2665 A*=2042,2
+"A* cost == Dijkstra cost [random_V3000, balanced, q4]",True,4.5679 vs 4.5679; expanded D=2785 A*=1440,2
+"A* cost == Dijkstra cost [random_V3000, balanced, q5]",True,6.6452 vs 6.6452; expanded D=2971 A*=2558,2
+DP == exhaustive [supplied_example],True,DP 48.00 vs exhaustive 48.00,3
+Greedy strictly worse [supplied_example],True,greedy 30.00 < DP 48.00,3
+DP == exhaustive [team_case_1],True,DP 22.00 vs exhaustive 22.00,3
+Greedy strictly worse [team_case_1],True,greedy 21.00 < DP 22.00,3
+DP == exhaustive [team_case_2],True,DP 10.40 vs exhaustive 10.40,3
+Greedy strictly worse [team_case_2],True,greedy 8.50 < DP 10.40,3
+DP == exhaustive [random_m5_B20],True,DP 65.40 vs exhaustive 65.40,3
+DP == exhaustive [random_m5_B50],True,DP 66.80 vs exhaustive 66.80,3
+DP == exhaustive [random_m5_B100],True,DP 78.70 vs exhaustive 78.70,3
+DP == exhaustive [random_m5_B200],True,DP 86.70 vs exhaustive 86.70,3
+DP == exhaustive [random_m10_B20],True,DP 102.50 vs exhaustive 102.50,3
+DP == exhaustive [random_m10_B50],True,DP 117.90 vs exhaustive 117.90,3
+DP == exhaustive [random_m10_B100],True,DP 130.50 vs exhaustive 130.50,3
+DP == exhaustive [random_m10_B200],True,DP 115.80 vs exhaustive 115.80,3
+DP == exhaustive [random_m14_B20],True,DP 165.50 vs exhaustive 165.50,3
+DP == exhaustive [random_m14_B50],True,DP 95.50 vs exhaustive 95.50,3
+DP == exhaustive [random_m14_B100],True,DP 142.10 vs exhaustive 142.10,3
+DP == exhaustive [random_m14_B200],True,DP 177.30 vs exhaustive 177.30,3
+"pop order is sorted by key, n=100",True,100 events,4
+"pop order is sorted by key, n=1000",True,1000 events,4
+"pop order is sorted by key, n=10000",True,10000 events,4
+"pop order is sorted by key, n=50000",True,50000 events,4
+equal times: priority then sequence; cancelled skipped,True,"order ['d', 'b', 'e', 'a'], lazy discards 1",4
+expiry of one effect keeps the other,True,after t=25 active=['evt_OilSpill_1'],4
+"three sorts agree [random, n=100]",True,,5
+"output non-decreasing under comparator [random, n=100]",True,,5
+"three sorts agree [random, n=500]",True,,5
+"output non-decreasing under comparator [random, n=500]",True,,5
+"three sorts agree [random, n=1000]",True,,5
+"output non-decreasing under comparator [random, n=1000]",True,,5
+"three sorts agree [random, n=5000]",True,,5
+"output non-decreasing under comparator [random, n=5000]",True,,5
+"three sorts agree [random, n=10000]",True,,5
+"output non-decreasing under comparator [random, n=10000]",True,,5
+"three sorts agree [sorted, n=100]",True,,5
+"output non-decreasing under comparator [sorted, n=100]",True,,5
+"three sorts agree [sorted, n=500]",True,,5
+"output non-decreasing under comparator [sorted, n=500]",True,,5
+"three sorts agree [sorted, n=1000]",True,,5
+"output non-decreasing under comparator [sorted, n=1000]",True,,5
+"three sorts agree [sorted, n=5000]",True,,5
+"output non-decreasing under comparator [sorted, n=5000]",True,,5
+"three sorts agree [sorted, n=10000]",True,,5
+"output non-decreasing under comparator [sorted, n=10000]",True,,5
+"three sorts agree [reverse, n=100]",True,,5
+"output non-decreasing under comparator [reverse, n=100]",True,,5
+"three sorts agree [reverse, n=500]",True,,5
+"output non-decreasing under comparator [reverse, n=500]",True,,5
+"three sorts agree [reverse, n=1000]",True,,5
+"output non-decreasing under comparator [reverse, n=1000]",True,,5
+"three sorts agree [reverse, n=5000]",True,,5
+"output non-decreasing under comparator [reverse, n=5000]",True,,5
+"three sorts agree [reverse, n=10000]",True,,5
+"output non-decreasing under comparator [reverse, n=10000]",True,,5
+"three sorts agree [duplicates, n=100]",True,,5
+"output non-decreasing under comparator [duplicates, n=100]",True,,5
+"three sorts agree [duplicates, n=500]",True,,5
+"output non-decreasing under comparator [duplicates, n=500]",True,,5
+"three sorts agree [duplicates, n=1000]",True,,5
+"output non-decreasing under comparator [duplicates, n=1000]",True,,5
+"three sorts agree [duplicates, n=5000]",True,,5
+"output non-decreasing under comparator [duplicates, n=5000]",True,,5
+"three sorts agree [duplicates, n=10000]",True,,5
+"output non-decreasing under comparator [duplicates, n=10000]",True,,5
+top-1 == first 1 of full sort,True,,5
+top-5 == first 5 of full sort,True,,5
+top-10 == first 10 of full sort,True,,5
+top-50 == first 50 of full sort,True,,5
+top-100 == first 100 of full sort,True,,5
+top-500 == first 500 of full sort,True,,5
+top-1000 == first 1000 of full sort,True,,5
+top-5000 == first 5000 of full sort,True,,5
+top-10000 == first 10000 of full sort,True,,5
+full tie broken by lower racer ID,True,,5
+sorts handle empty input,True,,5
+sorts handle single input,True,,5

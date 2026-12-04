@@ -1,0 +1,17 @@
+{
+  "python": "3.14.6",
+  "implementation": "CPython",
+  "os": "Windows-10-10.0.19045-SP0",
+  "processor": "Intel64 Family 6 Model 142 Stepping 10, GenuineIntel",
+  "machine": "AMD64",
+  "logical_cpus": 8,
+  "warmup_runs": 2,
+  "timed_runs": 7,
+  "seed": 2026,
+  "timer": "time.perf_counter around the algorithm call only",
+  "initialisation_included": false,
+  "date": "2026-11-28 01:07",
+  "total_runtime_s": 115.9,
+  "checks_passed": 189,
+  "checks_total": 189
+}
