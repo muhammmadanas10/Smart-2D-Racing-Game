@@ -4,14 +4,6 @@ Design and Analysis of Algorithms, semester project.
 
 A 2D top-down racing game built around graph, dynamic-programming, greedy, backtracking, MST, heap and sorting algorithms. You race one car against three deterministic computer opponents over three circuits. The Track Explorer and Algorithm Lab screens run the same algorithm code that the race uses.
 
-| No. | Roll number |
-|---|---|
-| 1 | i243088 |
-| 2 | i243137 |
-| 3 | i243164 |
-
-Section: C
-
 ---
 
 ## 1. Requirements
